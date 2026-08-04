@@ -6059,8 +6059,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -157462565
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 529418842, guid: 1f2a4b8c9aa547d49b1da62272707121, type: 3}
@@ -6131,6 +6131,8 @@ MonoBehaviour:
   playerDieSprite: {fileID: 138846616, guid: 1f2a4b8c9aa547d49b1da62272707121, type: 3}
   hitEffect: {fileID: 549764978}
   isPause: 0
+  trailNode: {fileID: 772308157}
+  trailSprite: {fileID: -1611433101708161823, guid: 68286233f8545b54292baa6a98b34346, type: 3}
 --- !u!60 &767153037
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -6215,6 +6217,50 @@ PolygonCollider2D:
       - {x: 0.32999998, y: -0.825}
       - {x: 0.7, y: -0.84499997}
   m_UseDelaunayMesh: 1
+--- !u!1 &772308156
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 772308158}
+  - component: {fileID: 772308157}
+  m_Layer: 0
+  m_Name: TrailNode
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &772308157
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 772308156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 264d2ed3090138740846af5921a425be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TrailNode
+--- !u!4 &772308158
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 772308156}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 671.63727, y: 345.27905, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &858637578
 GameObject:
   m_ObjectHideFlags: 0
@@ -7518,5 +7564,6 @@ SceneRoots:
   - {fileID: 1633462105}
   - {fileID: 168186520}
   - {fileID: 1113157886}
+  - {fileID: 772308158}
   - {fileID: 767153033}
   - {fileID: 486091827}

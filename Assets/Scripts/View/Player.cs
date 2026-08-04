@@ -8,6 +8,9 @@ public class Player : MonoBehaviour
     public Sprite playerDieSprite;
     public ParticleSystem hitEffect;
     public bool isPause = false;
+    public TrailNode trailNode;
+    public Sprite trailSprite;
+    private Vector3 trailOffset = new Vector3(0, 0, 0);
     private Vector2 moveDirection;
     private const float MOVE_SPEED = 2f;
     private readonly Vector2 STOP_DIRECTION = new Vector2(0, 0);
@@ -22,6 +25,7 @@ public class Player : MonoBehaviour
     void Start()
     {
         moveDirection = MOVE_DIRECTIONS[0];
+        StartCoroutine(trailNode.keepCreateTrail(transform, trailSprite, trailOffset));
     }
 
     void Update()

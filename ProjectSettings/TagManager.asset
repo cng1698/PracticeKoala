@@ -42,5 +42,11 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Trail
+    uniqueID: 3249530189
+    locked: 0
+  - name: Game
+    uniqueID: 4137504731
+    locked: 0
   m_RenderingLayers:
   - Default

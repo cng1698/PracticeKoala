@@ -12,7 +12,7 @@ public class Player : MonoBehaviour
     public Sprite trailSprite;
     private Vector3 trailOffset = new Vector3(0, 0, 0);
     private Vector2 moveDirection;
-    private const float MOVE_SPEED = 2f;
+    private const float MOVE_SPEED = 1.5f;
     private readonly Vector2 STOP_DIRECTION = new Vector2(0, 0);
     private readonly List<Vector2> MOVE_DIRECTIONS = new List<Vector2>
     {

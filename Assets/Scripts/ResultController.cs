@@ -61,9 +61,11 @@ public class ResultController : MonoBehaviour
             newRecordImage.color.r, newRecordImage.color.g, newRecordImage.color.b, 0
         );
         newRecordImage.gameObject.SetActive(GameModel.instance.getIsNewRecord());
+        backButton.enabled = false;
         backButton.image.color = new Color(
             backButton.image.color.r, backButton.image.color.g, backButton.image.color.b, 0
         );
+        replayButton.enabled = false;
         replayButton.image.color = new Color(
             replayButton.image.color.r, replayButton.image.color.g, replayButton.image.color.b, 0
         );
@@ -77,8 +79,14 @@ public class ResultController : MonoBehaviour
             bestScoreText.DOFade(1, ENTER_ANIMATION_DURATION).OnComplete(() =>
             {
                 newRecordImage.DOFade(1, ENTER_ANIMATION_DURATION);
-                backButton.image.DOFade(1, ENTER_ANIMATION_DURATION);
-                replayButton.image.DOFade(1, ENTER_ANIMATION_DURATION);
+                backButton.image.DOFade(1, ENTER_ANIMATION_DURATION).OnComplete(() =>
+                {
+                    backButton.enabled = true;
+                });
+                replayButton.image.DOFade(1, ENTER_ANIMATION_DURATION).OnComplete(() =>
+                {
+                    replayButton.enabled = true;
+                });
             });
         });
     }

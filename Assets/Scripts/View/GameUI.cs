@@ -14,6 +14,7 @@ public class GameUI : MonoBehaviour
     }
     public void onClickPause()
     {
+        SoundManager.instance.playSound(SoundManager.instance.BUTTON_CLICK_SOUND);
         clickPause?.Invoke();
     }
 

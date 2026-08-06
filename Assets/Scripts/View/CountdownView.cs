@@ -27,6 +27,7 @@ public class CountdownView : MonoBehaviour
     {
         while (countdownNumber > 0)
         {
+            SoundManager.instance.playSound(SoundManager.instance.COUNTER_SOUND);
             countdownText.text = countdownNumber.ToString("0");
             yield return new WaitForSeconds(COUNTDOWN_INTERVAL);
             countdownNumber--;

@@ -17,12 +17,14 @@ public class ResultController : MonoBehaviour
     void Start()
     {
         GameModel.instance.updateScore();
+        SoundManager.instance.playMusic(SoundManager.instance.RESULT_MUSIC, true);
         initResultView();
         playEnterTransition();
     }
 
     public void onClickBackButton()
     {
+        SoundManager.instance.playSound(SoundManager.instance.BUTTON_CLICK_SOUND);
         transition.playExitTransition(() =>
         {
             // Transition complete callback (if needed)
@@ -31,6 +33,7 @@ public class ResultController : MonoBehaviour
 
     public void onClickReplayButton()
     {
+        SoundManager.instance.playSound(SoundManager.instance.BUTTON_CLICK_SOUND);
         transition.playExitTransition(() =>
         {
             // Transition complete callback (if needed)

@@ -46,6 +46,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1dee33160a722a647bdc5a90bc948627, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundManager
+  LOBBY_MUSIC: {fileID: 8300000, guid: 8173fc8d65d405d468eb9bf7783a4109, type: 3}
+  GAME_MUSIC: {fileID: 8300000, guid: a506f426c1d0da240b546036c2555230, type: 3}
+  RESULT_MUSIC: {fileID: 8300000, guid: 88d33666396475b4297bcdecf9cb4ec8, type: 3}
+  BUTTON_CLICK_SOUND: {fileID: 8300000, guid: a0be781b825c8cf4b8fff020208d095e, type: 3}
+  COUNTER_SOUND: {fileID: 8300000, guid: 7dfd678213802654e8b64edb582d292d, type: 3}
+  CHANGE_DIRECTION_SOUND: {fileID: 8300000, guid: be9b34a0ff1f0964f894a5d40215f67c, type: 3}
+  GAME_OVER_SOUND: {fileID: 8300000, guid: 0d08b2fe36a6db445aa5ebc2a1af0102, type: 3}
+  SCORE_UP_SOUND: {fileID: 8300000, guid: aabc3227dab42c1458e2f06c6d4f0c4f, type: 3}
   musicSource: {fileID: 2798712003238855282}
   soundSource: {fileID: 2857110828987006548}
 --- !u!1 &1025001950084494294
@@ -221,7 +229,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0

@@ -25,6 +25,7 @@ public class LobbyController : MonoBehaviour
     void Start()
     {
         bestScoreText.text = GameModel.instance.getBestScore().ToString();
+        SoundManager.instance.playMusic(SoundManager.instance.LOBBY_MUSIC, true);
         playLogoAnimation();
         playEnterTransition();
         updateSoundButtonSprite();
@@ -32,6 +33,7 @@ public class LobbyController : MonoBehaviour
 
     public void OnClickStart()
     {
+        SoundManager.instance.playSound(SoundManager.instance.BUTTON_CLICK_SOUND);
         transition.playExitTransition(() =>
         {
             // Transition complete callback (if needed)
@@ -40,6 +42,7 @@ public class LobbyController : MonoBehaviour
 
     public void OnClickSoundButton()
     {
+        SoundManager.instance.playSound(SoundManager.instance.BUTTON_CLICK_SOUND);
         bool isSoundOn = GameModel.instance.getSound();
         GameModel.instance.setSound(!isSoundOn);
         SoundManager.instance.UpdateSoundSettings();

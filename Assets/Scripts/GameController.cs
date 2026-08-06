@@ -38,6 +38,7 @@ public class GameController : MonoBehaviour
     void Start()
     {
         GameModel.instance.ResetScore();
+        SoundManager.instance.playMusic(SoundManager.instance.GAME_MUSIC, true);
         isGameOver = false;
         isPaused = true;
         player.isPause = true;
@@ -83,6 +84,7 @@ public class GameController : MonoBehaviour
         }
         if (player != null)
         {
+            SoundManager.instance.playSound(SoundManager.instance.CHANGE_DIRECTION_SOUND);
             player.changeMoveDirection();
         }
     }
@@ -90,6 +92,7 @@ public class GameController : MonoBehaviour
     private void addScore()
     {
         int currentScore = GameModel.instance.getScore();
+        SoundManager.instance.playSound(SoundManager.instance.SCORE_UP_SOUND);
         currentScore++;
         GameModel.instance.setScore(currentScore);
         gameUI.setScoreNumber(currentScore);
@@ -97,6 +100,7 @@ public class GameController : MonoBehaviour
     }
     private void doGameOver()
     {
+        SoundManager.instance.playSound(SoundManager.instance.GAME_OVER_SOUND);
         isGameOver = true;
         player.isPause = true;
         dartManager.isPause = true;

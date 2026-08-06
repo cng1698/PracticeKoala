@@ -1,8 +1,20 @@
 using UnityEngine;
-using UnityEngine.UI;
 
 public class SoundManager : MonoBehaviour
 {
+
+    [Header("Music Clips")]
+    public AudioClip LOBBY_MUSIC;
+    public AudioClip GAME_MUSIC;
+    public AudioClip RESULT_MUSIC;
+    [Header("Sound Clips")]
+    public AudioClip BUTTON_CLICK_SOUND;
+    public AudioClip COUNTER_SOUND;
+    public AudioClip CHANGE_DIRECTION_SOUND;
+    public AudioClip GAME_OVER_SOUND;
+    public AudioClip SCORE_UP_SOUND;
+
+    [Header("Audio Sources")]
     public AudioSource musicSource;
     public AudioSource soundSource;
     public static SoundManager instance;
@@ -31,14 +43,25 @@ public class SoundManager : MonoBehaviour
         UpdateSoundSettings();
     }
 
-    public void playMusic(AudioClip clip)
+    public void playMusic(AudioClip clip, bool loop = true)
     {
+        if (clip == null)
+        {
+            Debug.LogWarning("Attempted to play a null music clip.");
+            return;
+        }
         musicSource.clip = clip;
+        musicSource.loop = loop;
         musicSource.Play();
     }
 
     public void playSound(AudioClip clip)
     {
+        if (clip == null)
+        {
+            Debug.LogWarning("Attempted to play a null sound clip.");
+            return;
+        }
         soundSource.PlayOneShot(clip);
     }
 

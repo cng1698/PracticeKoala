@@ -61,22 +61,26 @@ public class PauseView : MonoBehaviour
 
     public void onClickResume()
     {
+        SoundManager.instance.playSound(SoundManager.instance.BUTTON_CLICK_SOUND);
         clickResume?.Invoke();
     }
 
     public void onClickBack()
     {
+        SoundManager.instance.playSound(SoundManager.instance.BUTTON_CLICK_SOUND);
         clickBack?.Invoke();
     }
 
     public void onClickReplay()
     {
+        SoundManager.instance.playSound(SoundManager.instance.BUTTON_CLICK_SOUND);
         clickReplay?.Invoke();
     }
 
     public void onClickSound()
     {
         bool isSoundOn = GameModel.instance.getSound();
+        SoundManager.instance.playSound(SoundManager.instance.BUTTON_CLICK_SOUND);
         GameModel.instance.setSound(!isSoundOn);
         SoundManager.instance.UpdateSoundSettings();
         updateSoundButtonSprite();
